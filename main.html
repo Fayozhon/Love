@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<title>Uldana System</title>
+
+<style>
+
+body{
+background:black;
+color:#00ff9f;
+font-family:monospace;
+text-align:center;
+padding:40px;
+}
+
+h1{
+font-size:40px;
+text-shadow:0 0 10px #00ff9f;
+}
+
+p{
+font-size:18px;
+max-width:700px;
+margin:auto;
+line-height:1.6;
+}
+
+button{
+margin:15px;
+padding:12px 30px;
+background:black;
+border:2px solid #00ff9f;
+color:#00ff9f;
+font-size:16px;
+cursor:pointer;
+}
+
+button:hover{
+background:#00ff9f;
+color:black;
+}
+
+.timer{
+font-size:28px;
+margin-top:20px;
+color:#ff4d6d;
+}
+
+</style>
+
+</head>
+
+<body>
+<body onload="startLoveTimer(); finalAccessAnimation()">
+<canvas id="matrix"></canvas>
+
+<h1>WELCOME ULDANA ❤️</h1>
+
+<h2>Мы вместе уже:</h2>
+
+<div class="timer" id="loveTimer"></div>
+
+<br><br>
+
+<p>
+Жаным...  
+Среди миллионов людей именно ты появилась в моей жизни.
+<br><br>
+Обычный день, обычный чат в Telegram…  
+и вдруг всё изменилось.
+<br><br>
+Ты видишь во мне уверенного, харизматичного и умного парня.  
+Но рядом с тобой я становлюсь ещё лучше.
+<br><br>
+Ты делаешь мои дни ярче.
+<br><br>
+И этот сайт — просто маленькое доказательство того,  
+как много ты для меня значишь.
+<br><br>
+— Файозхон
+</p>
+
+<br><br>
+
+<button onclick="location.href='gallery.html'">Фотографии</button>
+<button onclick="location.href='game.html'">Мини игра</button>
+<button onclick="location.href='secret.html'">Открыть секрет</button>
+<script>
+
+var startDate = new Date("Feb 8, 2026 00:00:00").getTime();
+
+setInterval(function(){
+
+var now = new Date().getTime();
+var distance = now - startDate;
+
+var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+var hours = Math.floor((distance % (1000*60*60*24))/(1000*60*60));
+var minutes = Math.floor((distance % (1000*60*60))/(1000*60));
+
+document.getElementById("loveTimer").innerHTML =
+days + " дней " + hours + " часов " + minutes + " минут";
+
+},1000);
+
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>

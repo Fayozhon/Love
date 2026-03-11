@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<title>Accessing Uldana...</title>
+
+<style>
+body{
+    background:black;
+    color:#00ff9f;
+    font-family: monospace;
+    text-align:center;
+    padding-top:120px;
+}
+
+h1{
+    font-size:40px;
+    text-shadow:0 0 10px #00ff9f;
+}
+
+p{
+    font-size:18px;
+}
+
+button{
+    margin-top:40px;
+    padding:15px 40px;
+    background:black;
+    border:2px solid #00ff9f;
+    color:#00ff9f;
+    font-size:18px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#00ff9f;
+    color:black;
+}
+
+.heart{
+    color:red;
+}
+</style>
+
+</head>
+
+<body>
+
+<canvas id="matrix"></canvas>    
+<h1>Initializing System...</h1>
+
+<p>> searching the most important person...</p>
+<p>> found: <b>ULDANA</b> <span class="heart">❤</span></p>
+
+<br>
+
+<p>
+Этот сайт был создан одним человеком<br>
+для одной девушки.
+</p>
+
+<p>
+Жан... если ты это читаешь,<br>
+значит ты вошла в мою систему.
+</p>
+
+<button onclick="enterSite()">Войти в систему</button>
+
+<script>
+
+function enterSite(){
+    window.location.href="main.html"
+}
+
+</script>
+
+<script src="script.js"></script>
+</body>
+</html>

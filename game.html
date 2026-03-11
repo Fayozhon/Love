@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<title>Catch the Love</title>
+
+<style>
+
+body{
+background:black;
+color:#00ff9f;
+font-family:monospace;
+text-align:center;
+overflow:hidden;
+}
+
+h1{
+margin-top:30px;
+}
+
+#score{
+font-size:24px;
+margin:20px;
+}
+
+.heart{
+position:absolute;
+color:red;
+font-size:30px;
+cursor:pointer;
+}
+
+button{
+margin-top:40px;
+padding:10px 25px;
+background:black;
+border:2px solid #00ff9f;
+color:#00ff9f;
+cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Поймай сердца ❤️</h1>
+
+<div id="score">Сердец: 0</div>
+
+<button onclick="location.href='main.html'">Назад</button>
+
+<script>
+
+let score = 0;
+
+function createHeart(){
+
+let heart = document.createElement("div");
+heart.classList.add("heart");
+heart.innerHTML="❤️";
+
+heart.style.left=Math.random()*window.innerWidth+"px";
+heart.style.top="-50px";
+
+document.body.appendChild(heart);
+
+let fall=setInterval(function(){
+
+heart.style.top=(heart.offsetTop+5)+"px";
+
+if(heart.offsetTop>window.innerHeight){
+heart.remove();
+clearInterval(fall);
+}
+
+},30);
+
+heart.onclick=function(){
+
+score++;
+document.getElementById("score").innerText="Сердец: "+score;
+
+heart.remove();
+
+if(score==10){
+alert("❤️ Секрет разблокирован! Жаным ты лучшая ❤️");
+}
+
+}
+
+}
+
+setInterval(createHeart,800);
+
+</script>
+
+<body onload="startGame()"></body>
+<canvas id="matrix"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
